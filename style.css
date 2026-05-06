@@ -117,18 +117,72 @@ footer {
     letter-spacing: 1px;
 }
 
-main section img{
+.sobremi {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px; /* Espacio entre la imagen y el bloque de texto */
+    margin-top: 50px; /* Esto evita que la imagen se meta en el menú */
+    list-style: none;
+}
+
+main section img {
     height: 55vh;
     border-radius: 100%;
     border: solid 2px white;
+    /* Eliminamos posibles posiciones absolutas si las tuvieras */
 }
 
 main section h1 {
-    display: flex;
-    justify-content: center;
+    margin-bottom: 10px; /* Espacio pequeño entre el título y el párrafo */
+    font-size: 2.5rem;
 }
 
-main section p {
+/* Contenedor principal */
+.section-cards {
     display: flex;
     justify-content: center;
+    gap: 20px;
+    padding: 50px 20px;
+    flex-wrap: wrap;
+    background-color: var(--colorRojo); /* Para que coincida con tu fondo */
+}
+
+/* Estilo de la Card */
+.card {
+    background-color: rgba(255, 255, 255, 0.1); /* Fondo semi-transparente para estilo moderno */
+    border: 3px solid white; /* El azul de tu cara en la foto */
+    border-radius: 20px;
+    padding: 25px;
+    width: 300px;
+    text-align: center;
+    color: var(--colorTexto);
+    transition: var(--transicion);
+    backdrop-filter: blur(5px); /* Efecto de cristal */
+    cursor: pointer;
+}
+
+/* Títulos y textos dentro de la card */
+.card h1 {
+    color: var(--colorTexto); /* Amarillo para resaltar el título */
+    margin-bottom: 10px;
+    font-family: sans-serif;
+    text-transform: uppercase;
+}
+
+.card p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
+/* Efecto Hover (al pasar el ratón) */
+.card:hover {
+    transform: translateY(-10px); /* Sube un poquito */
+    background-color: var(--colorAmarillo);
+    color: black;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card:hover h1 {
+    color: black; /* El título cambia a blanco en hover */
 }
