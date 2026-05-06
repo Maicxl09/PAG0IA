@@ -186,3 +186,71 @@ main section h1 {
 .card:hover h1 {
     color: black; /* El título cambia a blanco en hover */
 }
+
+/* CONTACTO */
+.contacto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 120px 20px 60px; /* espacio por el header */
+    text-align: center;
+}
+
+.contacto h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 10px black;
+}
+
+.contacto p {
+    margin-bottom: 30px;
+    color: #eee;
+}
+
+/* FORMULARIO */
+.contacto form {
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    gap: 15px;
+}
+
+.contacto input,
+.contacto textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 0.95rem;
+}
+
+.contacto textarea {
+    resize: none;
+    height: 120px;
+}
+
+/* BOTON */
+.contacto button {
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid white;
+    background: var(--colorRojo);
+    color: var(--colorTexto);
+    font-weight: bold;
+    cursor: pointer;
+    transition: var(--transicion);
+}
+
+.contacto button:hover {
+    background: var(--colorAmarillo);
+    color: black;
+    transform: translateY(-3px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 400px) {
+    .contacto form {
+        width: 100%;
+    }
+}
